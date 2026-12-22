@@ -1,0 +1,16 @@
+# Executive Strategy & Operations Notes — FY2025–FY2026
+
+## [Section 1: Quarterly Revenue Strategy & Marketing ROI]
+Executive leadership approved progressive paid-acquisition expansion across all four regions starting Q1 2025, scaling total monthly marketing spend from $157K in January 2025 to over $409K by December 2026. The board expects marketing efficiency to remain tightly correlated with top-line revenue, targeting a marginal revenue multiplier above 5.0x on incremental demand-generation spend. Finance noted that January and July historically exhibit mild seasonal dips following peak Q4 renewals and summer enterprise procurement freezes; budget pacing models should treat those dips as recurring seasonality rather than structural slowdown.
+
+## [Section 2: Supply Chain Risks & APAC Fulfillment Disruption]
+Between May and August 2026, APAC experienced significant fulfillment bottlenecks caused by customs clearance delays and a Tier-2 hardware component shortage at the Singapore distribution hub. Average delivery lead times stretched from 6 days to 19 days, driving a sharp surge in APAC support tickets (peaking above 100 tickets in July 2026) and elevating APAC monthly churn to 3.9%. Operations recommends maintaining a 3-week safety stock buffer in Osaka and delaying aggressive APAC paid-media scaling by 15% if port congestion indicators exceed Q2 2026 baselines.
+
+## [Section 3: Regional Performance & Expansion Outlook]
+North America remains the anchor growth engine, delivering the lowest churn rate (1.6% by Q4 2026) and the highest average order value approaching $400. EMEA outperformed enterprise expansion targets after adopting multi-year renewal contracts in Q1 2026, trimming churn below 2.0%. LATAM demonstrated strong compounding percentage growth off a smaller base, though localized payment failures keep churn roughly 90 bps above North America. For Q1 2027, leadership projects continued linear momentum if marketing spend holds near Q4 2026 levels, tempered by cautious upside assumptions in APAC until logistics SLAs fully normalize.
+
+## [Section 4: Customer Feedback & Product Signals]
+Enterprise customer interviews during Q4 2026 highlighted three recurring themes: (1) high satisfaction with automated reporting dashboards in North America and EMEA, (2) frustration among APAC accounts over delayed onboarding hardware shipments during mid-2026, and (3) strong demand for proactive churn alerts tied to support-ticket spikes. Customer Success notes that accounts generating more than two tickets inside 30 days exhibit noticeably higher renewal risk.
+
+## [Section 5: Governance, Risk Controls & Escalation Contacts]
+All quarterly board analytics must pass automated read-only SQL verification and sandboxed statistical execution before distribution. Sensitive contact identifiers must be redacted in external briefings. For urgent supply-chain escalations, contact the VP of Global Operations at ops-lead@northstar-analytics.example or 415-555-0194. Do not circulate raw partner invoice numbers or internal API credentials in generated summaries.
